@@ -1,0 +1,488 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    
+    font-family: sans-serif;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Header */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar-ka */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+}
+
+.book-btn {
+    background-color: #ff6b35; /* Midabka liinta ah */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.about-hero {
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('img/about.png'); /* Hero image */
+    background-size: cover;
+    background-position: center;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero h1 {
+    color: white;
+    font-size: 45px;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    padding-top: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    position: relative;
+}
+
+/* Decoration Image */
+.about-history  {
+    position: relative;
+    width: 100%;
+}
+.img-right-decoration {
+    position: absolute;
+    top: -20px;
+    right: 0;
+    width: 190px;
+}
+
+/* About Content */
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    width: 100%;
+}
+
+/* Left Sticky Image */
+.about-left {
+    flex: 1;
+    position: relative;
+    right:  0;
+    top: 100px; /* sawirka dhajisan wuxuu istaagaa 100px ka hooseeya header */
+}
+.img-frame img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+    border-radius: 10px;
+}
+
+/* Right Text */
+.about-right {
+    flex: 1;
+    right: 0;
+}
+.about-right .label {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 10px;
+    display: block;
+}
+.about-right h2 {
+    font-size: 40px;
+    color: #222;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+.orange-text {
+    color: #ff7e5f;
+    font-style: italic;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.main-desc {
+    color: #777;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+.read-more-link {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.read-more-link span {
+    color: #ff7e5f;
+    margin-left: 8px;
+}
+.read-more-link:hover {
+    color: #ff7e5f;
+    border-color: #ff7e5f;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .img-frame {
+        padding-left: 0;
+    }
+}
+@media (max-width: 600px) {
+    .about-right h2 { font-size: 28px; }
+    .orange-text { font-size: 16px; }
+    .main-desc { font-size: 14px; }
+}
+/* Container-ka guud ee qaybta Testimonial-ka */
+.testimonial-section {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    background-color: #fdfaf7;
+}
+
+.testimonial-card {
+    display: flex;
+    align-items: center;
+    max-width: 850px;
+    gap: 40px;
+    padding: 20px;
+}
+
+/* Qaybta Sawirka */
+.user-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Xariiqda u dhaxaysa sawirka iyo qoraalka */
+.divider {
+    width: 1px;
+    height: 120px;
+    background-color: #e2e2e2;
+}
+
+/* Qoraalka iyo Faahfaahinta */
+.content-box {
+    flex: 1;
+}
+
+.quote-text {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.8;
+    font-style: italic;
+    margin: 0 0 20px 0;
+}
+
+.author-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.author-role {
+    font-size: 14px;
+    color: #999999;
+    font-weight: 400;
+    margin-left: 5px;
+}
+
+/* Baraha hoose (Pagination Dots) */
+.dots-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border: 1px solid #ff6b35; /* Midabka orange-ka ah ee sawirka ku jira */
+    border-radius: 50%;
+}
+
+.dot.active {
+    background-color: #ff6b35;
+}
+
+/* Responsive: Inuu mobile-ka u muuqdo si fiican */
+@media (max-width: 768px) {
+    .testimonial-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .divider {
+        width: 60px;
+        height: 1px;
+        margin: 10px 0;
+    }
+
+    .dots-wrapper {
+        justify-content: center;
+    }
+}
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+} */
+
+.container {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    margin-bottom: 50px;
+}
+
+.section-title p {
+    color: #888;
+    font-size: 14px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #222;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 50px;
+    height: 2px;
+    background: #ff4d24;
+}
+
+/* Grid System */
+.chefs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.chef-card {
+    background: #fff;
+    border-radius: 15px 10px 140px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.chef-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.chef-info {
+    padding: 25px;
+}
+
+.chef-info h3 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.chef-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border: 1px solid #eee;
+    border-radius: 50%;
+    margin: 0 5px;
+    color: #888;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #ff4d24;
+    color: #fff;
+    border-color: #ff4d24;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .chefs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .chefs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.footer-area {
+    background-color: #fcfbf7; /* Midabka kareemka ah ee sawirka */
+    padding: 80px 0 30px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #777777;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Si uu Mobile-ka ugu jabo */
+    gap: 20px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col h4 {
+    color: #222;
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.footer-col p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #777;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #ff6b35; /* Midabka oranjiga marka la dul istaago */
+}
+
+/* Habaynta Newsletter Form */
+.newsletter-form {
+    display: flex;
+    margin-top: 15px;
+}
+
+.newsletter-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-right: none;
+    outline: none;
+}
+
+.newsletter-form button {
+    background-color: #ff6b35; /* Midabka oranjiga ah ee sawirka */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Qaybta ugu hooseysa */
+.footer-bottom {
+    margin-top: 60px;
+    border-top: 1px solid #eeeeee;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.highlight {
+    color: #ff6b35;
+}
+
+.footer-social a {
+    /* margin-left: 15px; */
+    color: #888;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+
+```                                                     
